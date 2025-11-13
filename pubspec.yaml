@@ -1,0 +1,13 @@
+name: encryption_tool
+description: A Dart command-line application for AES encryption and decryption
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  encrypt: ^5.0.3
+  args: ^2.4.2
+
+dev_dependencies:
+  lints: ^3.0.0

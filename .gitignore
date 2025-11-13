@@ -1,0 +1,46 @@
+# Dart / Flutter files
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Test coverage
+coverage/
+.test_coverage.dart
+
+# Compiled files
+*.class
+*.log
+*.pyc
+*.swp
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Sensitive data (if any)
+*.env
+secrets/
+keys/
+credentials/
+
+# Documentation generated files
+doc/api/
+.pub/
